@@ -358,6 +358,8 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
 
 /* Signup / Auth */
 .auth-s{background:var(--green-deep);padding:100px 24px;position:relative;overflow:hidden}
+.quiz-s + .auth-s{padding-top:72px;border-top:1px solid rgba(23,184,200,.09)}
+.quiz-s:has(+ .auth-s){padding-bottom:72px}
 .auth-s::before{content:'';position:absolute;bottom:-160px;left:-160px;width:520px;height:520px;background:radial-gradient(circle,rgba(23,184,200,.08),transparent 70%);pointer-events:none}
 .auth-grid{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative}
 .auth-copy .sh{margin-bottom:4px}
@@ -628,6 +630,42 @@ try {
 <button class="qnext" id="qnext" type="button">Next →</button>
 </div>
 </div>
+</div>
+</div>
+</section>
+<!-- Weekly email signup: sits right after the quiz results -->
+<section aria-labelledby="signup-h" class="auth-s" id="signup">
+<div class="auth-grid">
+<div class="auth-copy reveal-l">
+<div class="stag"><span class="stag-l"></span>Weekly Drop</div>
+<h2 class="sh light" id="signup-h">Get the Science,<br/><span class="tgold">Not the Spam.</span></h2>
+<p class="slead light">One fitness study in plain English, the Toronto gym promos worth knowing about, and one thing to try at your next workout. Free every Sunday.</p>
+<div class="auth-list">
+<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>One study a week, with a link so you can check it</span></div>
+<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Gym promos we find around Toronto</span></div>
+<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Unsubscribe in one click. We never sell your data.</span></div>
+</div>
+</div>
+<div class="auth-card reveal-r d1">
+<div class="auth-card-t">Join Protein Bros Weekly</div>
+<div class="auth-card-s">One free email every Sunday.</div>
+<form action="https://app.kit.com/forms/10376593/subscriptions" class="auth-form" id="signupForm" method="post" novalidate="">
+<div class="auth-field">
+<label for="su-name">First name (optional)</label>
+<input autocomplete="given-name" id="su-name" maxlength="80" name="fields[first_name]" placeholder="Alex" type="text"/>
+</div>
+<div class="auth-field">
+<label for="su-email">Email</label>
+<input autocomplete="email" id="su-email" maxlength="120" name="email_address" placeholder="your@email.com" required="" type="email"/>
+</div>
+<div class="checkrow">
+<input id="su-consent" required="" type="checkbox"/>
+<label for="su-consent">I agree to get a weekly email from Protein Bros and accept the <a href="/privacy.html" style="color:rgba(23,184,200,.85);text-decoration:underline">Privacy Policy</a>. Unsubscribe anytime.</label>
+</div>
+<button class="auth-submit" id="signupSubmit" type="submit">Subscribe for Free</button>
+<p aria-live="polite" class="auth-msg" id="signupMsg" role="status"></p>
+</form>
+<p class="auth-note">We’ll send one email to confirm it’s you. <a href="/privacy.html">How we handle your data</a>.</p>
 </div>
 </div>
 </section>
@@ -1543,41 +1581,6 @@ try {
 </div>
 </section>
 <!-- Signup / Subscribe -->
-<section aria-labelledby="signup-h" class="auth-s" id="signup">
-<div class="auth-grid">
-<div class="auth-copy reveal-l">
-<div class="stag"><span class="stag-l"></span>Weekly Drop</div>
-<h2 class="sh light" id="signup-h">Get the Science,<br/><span class="tgold">Not the Spam.</span></h2>
-<p class="slead light">One fitness study in plain English, the Toronto gym promos worth knowing about, and one thing to try at your next workout. Free every Sunday.</p>
-<div class="auth-list">
-<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>One study a week, with a link so you can check it</span></div>
-<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Gym promos we find around Toronto</span></div>
-<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Unsubscribe in one click. We never sell your data.</span></div>
-</div>
-</div>
-<div class="auth-card reveal-r d1">
-<div class="auth-card-t">Join Protein Bros Weekly</div>
-<div class="auth-card-s">One free email every Sunday.</div>
-<form action="https://app.kit.com/forms/10376593/subscriptions" class="auth-form" id="signupForm" method="post" novalidate="">
-<div class="auth-field">
-<label for="su-name">First name (optional)</label>
-<input autocomplete="given-name" id="su-name" maxlength="80" name="fields[first_name]" placeholder="Alex" type="text"/>
-</div>
-<div class="auth-field">
-<label for="su-email">Email</label>
-<input autocomplete="email" id="su-email" maxlength="120" name="email_address" placeholder="your@email.com" required="" type="email"/>
-</div>
-<div class="checkrow">
-<input id="su-consent" required="" type="checkbox"/>
-<label for="su-consent">I agree to get a weekly email from Protein Bros and accept the <a href="/privacy.html" style="color:rgba(23,184,200,.85);text-decoration:underline">Privacy Policy</a>. Unsubscribe anytime.</label>
-</div>
-<button class="auth-submit" id="signupSubmit" type="submit">Subscribe for Free</button>
-<p aria-live="polite" class="auth-msg" id="signupMsg" role="status"></p>
-</form>
-<p class="auth-note">We’ll send one email to confirm it’s you. <a href="/privacy.html">How we handle your data</a>.</p>
-</div>
-</div>
-</section>
 </main>
 <!-- Footer -->
 <footer class="footer">
