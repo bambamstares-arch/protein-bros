@@ -53,7 +53,7 @@
 <meta content="Ships from" name="twitter:label2"/>
 <meta content="Amazon.ca" name="twitter:data2"/>
 <!-- Security headers -->
-<meta content="default-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; frame-src 'none'; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://m.media-amazon.com https://www.facebook.com; connect-src https://www.facebook.com; frame-ancestors 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
+<meta content="default-src 'self'; base-uri 'self'; form-action 'self' https://app.kit.com; object-src 'none'; frame-src 'none'; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://m.media-amazon.com https://www.facebook.com; connect-src https://www.facebook.com https://app.kit.com; frame-ancestors 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
 <meta content="nosniff" http-equiv="X-Content-Type-Options"/>
 <meta content="DENY" http-equiv="X-Frame-Options"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
@@ -1548,43 +1548,33 @@ try {
 <div class="auth-copy reveal-l">
 <div class="stag"><span class="stag-l"></span>Weekly Drop</div>
 <h2 class="sh light" id="signup-h">Get the Science,<br/><span class="tgold">Not the Spam.</span></h2>
-<p class="slead light">Get our new Top 5 supplement guides for Canada, price-drop alerts on Amazon.ca, and myth-busting research summaries — every Thursday.</p>
+<p class="slead light">One fitness study in plain English, the Toronto gym promos worth knowing about, and one thing to try at your next workout. Free every Sunday.</p>
 <div class="auth-list">
-<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>New evidence-based product rankings before anyone else</span></div>
-<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Amazon.ca deal alerts on the supplements you already use</span></div>
+<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>One study a week, with a link so you can check it</span></div>
+<div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Gym promos we find around Toronto</span></div>
 <div class="auth-li"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20 6L9 17l-5-5"></path></svg><span>Unsubscribe in one click. We never sell your data.</span></div>
 </div>
 </div>
 <div class="auth-card reveal-r d1">
-<div class="auth-card-t">Create your free account</div>
-<div class="auth-card-s">Subscribe to updates &amp; save your quiz results.</div>
-<button aria-label="Continue with Google" class="gbtn" id="googleBtn" type="button">
-<svg aria-hidden="true" viewbox="0 0 48 48">
-<path d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" fill="#EA4335"></path>
-<path d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" fill="#4285F4"></path>
-<path d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" fill="#FBBC05"></path>
-<path d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" fill="#34A853"></path>
-</svg>
-        Continue with Google
-      </button>
-<div class="auth-div">or</div>
-<form class="auth-form" id="signupForm" novalidate="">
+<div class="auth-card-t">Join Protein Bros Weekly</div>
+<div class="auth-card-s">One free email every Sunday.</div>
+<form action="https://app.kit.com/forms/10376593/subscriptions" class="auth-form" id="signupForm" method="post" novalidate="">
 <div class="auth-field">
-<label for="su-name">Name</label>
-<input autocomplete="name" id="su-name" maxlength="80" name="name" placeholder="Alex from Toronto" type="text"/>
+<label for="su-name">First name (optional)</label>
+<input autocomplete="given-name" id="su-name" maxlength="80" name="fields[first_name]" placeholder="Alex" type="text"/>
 </div>
 <div class="auth-field">
 <label for="su-email">Email</label>
-<input autocomplete="email" id="su-email" maxlength="120" name="email" placeholder="your@email.com" required="" type="email"/>
+<input autocomplete="email" id="su-email" maxlength="120" name="email_address" placeholder="your@email.com" required="" type="email"/>
 </div>
 <div class="checkrow">
 <input id="su-consent" required="" type="checkbox"/>
-<label for="su-consent">I agree to receive email updates and accept the <a href="/privacy.html" style="color:rgba(23,184,200,.85);text-decoration:underline">Privacy Policy</a>. (CASL compliant — unsubscribe anytime.)</label>
+<label for="su-consent">I agree to get a weekly email from Protein Bros and accept the <a href="/privacy.html" style="color:rgba(23,184,200,.85);text-decoration:underline">Privacy Policy</a>. Unsubscribe anytime.</label>
 </div>
 <button class="auth-submit" id="signupSubmit" type="submit">Subscribe for Free</button>
 <p aria-live="polite" class="auth-msg" id="signupMsg" role="status"></p>
 </form>
-<p class="auth-note">Demo build: the Google button and email form validate and confirm on-page. To go live, connect a Google OAuth Client ID and an email backend (e.g. Mailchimp/Supabase). <a href="#about">Learn how we handle data</a>.</p>
+<p class="auth-note">We’ll send one email to confirm it’s you. <a href="/privacy.html">How we handle your data</a>.</p>
 </div>
 </div>
 </section>
@@ -2291,8 +2281,7 @@ try {
     });
   }
 
-  // ---- Signup: Google demo + email form ----
-  var googleBtn = document.getElementById('googleBtn');
+  // ---- Signup: sends to the "proteinbros.ca website signup" form in Kit ----
   var signupForm = document.getElementById('signupForm');
   var signupMsg = document.getElementById('signupMsg');
   var signupSubmit = document.getElementById('signupSubmit');
@@ -2303,30 +2292,36 @@ try {
     signupMsg.classList.add(ok ? 'ok' : 'err');
   }
 
-  googleBtn.addEventListener('click', function () {
-    // Demo only: no credentials are collected. A real integration would call
-    // Google Identity Services (google.accounts.id) with your OAuth Client ID.
-    setMsg('Demo mode: Google sign-in isn’t wired up yet. Add a Google OAuth Client ID to enable it — no password is ever collected here.', true);
-  });
-
   signupForm.addEventListener('submit', function (e) {
     e.preventDefault();
     var emailInput = document.getElementById('su-email');
     var consent = document.getElementById('su-consent');
-    var email = emailInput.value.trim();
-    // Basic, safe client-side validation (server-side validation still required in production)
-    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    emailInput.value = emailInput.value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailInput.value);
     if (!valid) { setMsg('Please enter a valid email address.', false); emailInput.focus(); return; }
-    if (!consent.checked) { setMsg('Please agree to receive updates to continue.', false); consent.focus(); return; }
+    if (!consent.checked) { setMsg('Please tick the box to agree before you sign up.', false); consent.focus(); return; }
     signupSubmit.disabled = true;
-    signupSubmit.textContent = "You're in!";
-    // textContent (not innerHTML) — user input is never parsed as HTML
-    setMsg('Thanks! Check your inbox to confirm your subscription. (Demo: connect an email backend to send it for real.)', true);
-    signupForm.reset();
-    setTimeout(function () {
-      signupSubmit.disabled = false;
-      signupSubmit.textContent = 'Subscribe for Free';
-    }, 4000);
+    signupSubmit.textContent = 'Sending…';
+    setMsg('', true);
+    fetch(signupForm.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(signupForm) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d.status === 'success') {
+          setMsg('Almost done! Check your inbox (and spam) and click the link to confirm.', true);
+          signupForm.reset();
+        } else if (d.status === 'quarantined' && /^https:\/\/[a-z0-9.-]+\.(kit|convertkit)\.com\//.test(d.url || '')) {
+          window.location.href = d.url; // Kit wants a quick "are you human" check
+        } else {
+          setMsg('That didn’t work. Check your email address and try again.', false);
+        }
+      })
+      .catch(function () {
+        setMsg('We couldn’t reach the signup service. You haven’t been signed up yet, so please try again in a minute.', false);
+      })
+      .then(function () {
+        signupSubmit.disabled = false;
+        signupSubmit.textContent = 'Subscribe for Free';
+      });
   });
 })();
 </script>
